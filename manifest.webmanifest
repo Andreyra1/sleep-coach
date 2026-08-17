@@ -1,0 +1,23 @@
+{
+  "name": "Nightingale Sleep Coach",
+  "short_name": "Nightingale",
+  "description": "A private, adaptive baby sleep coach for naps and bedtime.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#17233f",
+  "icons": [
+    {
+      "src": "./app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

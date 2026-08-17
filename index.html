@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#17233f" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Nightingale" />
+    <meta name="description" content="A private, adaptive baby sleep coach for naps and bedtime." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Nightingale Sleep Coach</title>
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <main id="app" class="app-shell" aria-live="polite">
+      <div class="loading">Preparing today's rhythm...</div>
+    </main>
+
+    <dialog id="settingsDialog" class="settings-dialog">
+      <form id="settingsForm" method="dialog">
+        <div class="dialog-heading">
+          <div>
+            <p class="eyebrow">SLEEP PLAN</p>
+            <h2>Settings</h2>
+          </div>
+          <button class="icon-button" type="button" data-action="close-settings" aria-label="Close settings">&times;</button>
+        </div>
+
+        <label class="field">
+          <span>Usual morning wake</span>
+          <input id="wakeTime" name="wakeTime" type="time" required />
+        </label>
+        <label class="field">
+          <span>Current bedtime</span>
+          <input id="currentBedtime" name="currentBedtime" type="time" required />
+        </label>
+        <label class="field">
+          <span>Goal bedtime</span>
+          <input id="targetBedtime" name="targetBedtime" type="time" required />
+        </label>
+        <label class="field">
+          <span>Shift earlier every</span>
+          <select id="nightsPerStep" name="nightsPerStep">
+            <option value="1">1 night</option>
+            <option value="2">2 nights</option>
+            <option value="3">3 nights</option>
+          </select>
+        </label>
+
+        <div class="install-note">
+          <strong>Use it like an iPhone app</strong>
+          <span>In Safari, tap Share, then Add to Home Screen.</span>
+        </div>
+
+        <button class="primary-button" type="submit">Save sleep plan</button>
+        <button class="text-button danger" type="button" data-action="reset-data">Clear sleep history</button>
+      </form>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
